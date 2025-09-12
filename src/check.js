@@ -18,8 +18,6 @@ function isModule(dir) {
 }
 
 
-
-
 function mergeBuckets(object1, object2) {
   return lodash.mergeWith(object1, object2, (value1, value2) => {
     const array1 = value1 || [];
